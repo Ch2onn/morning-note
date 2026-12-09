@@ -1,13 +1,18 @@
 {
-  "publishedAt": "2026-12-09T13:03:47.654Z",
-  "builtAt": "2026-12-09T13:02:26.863Z",
+  "publishedAt": "2026-12-09T13:27:32.595Z",
+  "builtAt": "2026-12-09T13:27:32.545Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
     "id": "2026-12-09_daily",
     "date": "2026-12-09",
     "mode": "daily",
     "title": "FOMC D-1, 생산성 4.9%가 반가운 이유 | 12-09 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-09_daily"
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-09_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-09_daily/",
+    "thumbUrl": "https://ch2onn.github.io/morning-note/thumbs/2026-12-09_daily.jpg",
+    "topic": "FOMC 하루 전, 3분기 생산성 4.9%",
+    "indices": "S&P 500 +0.48% · 나스닥 +0.84%",
+    "opening": "10년물 5.004% · WTI $82.29 (🟢 +0.86%) · VIX 21.83 · 반도체지수 🔴 -0.65% · 비트코인 $47,298 (🔴 -0.22%)"
   },
   "posts": 1
 }
