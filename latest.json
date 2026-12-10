@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-09T13:42:43.756Z",
-  "builtAt": "2026-12-09T13:42:43.696Z",
+  "publishedAt": "2026-12-10T00:40:40.298Z",
+  "builtAt": "2026-12-10T00:40:37.848Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-09_daily",
-    "date": "2026-12-09",
+    "id": "2026-12-10_daily",
+    "date": "2026-12-10",
     "mode": "daily",
-    "title": "FOMC D-1, 생산성 4.9%가 반가운 이유 | 12-09 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-09_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-09_daily/",
-    "thumbUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261207-tesla-spacex-mb-1231-8e9381.jpg",
-    "thumbW": 1200,
-    "thumbH": 630,
-    "topic": "스페이스X·테슬라 합병 무산",
-    "indices": "S&P 500 +0.48% · 나스닥 +0.84%",
-    "opening": "이틀 연속 AI발 매도가 나왔던 시장이 오늘은 숨을 돌렸습니다."
+    "title": "연준은 '두 번 더', 10년물은 5% 아래로 | 12-10 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-10_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-10_daily/",
+    "thumbUrl": "https://media.cnn.com/api/v1/images/stellar/prod/ap26343706088615.jpg?c=16x9&q=w_1600,c_fill",
+    "thumbW": 1600,
+    "thumbH": 900,
+    "topic": "연준 0.25%p 인상, 2027년 두 번 더 예고 · 워시 의장 기자회견",
+    "indices": "S&P 500 +0.01% · 나스닥 +0.16%",
+    "opening": "연준이 금리를 올리고 내년 두 번 더를 예고하자 S&P 500은 장중 -1.4%까지 밀렸는데요,"
   },
-  "posts": 1
+  "posts": 2
 }
