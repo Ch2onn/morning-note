@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-10T22:13:32.100Z",
-  "builtAt": "2026-12-10T22:13:29.855Z",
+  "publishedAt": "2026-12-27T22:13:42.171Z",
+  "builtAt": "2026-12-27T22:13:40.007Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-11_daily",
-    "date": "2026-12-11",
-    "mode": "daily",
-    "title": "물가는 예상대로, 막힌 건 AI 돈줄 | 12-11 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-11_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-11_daily/",
-    "thumbUrl": "https://wchstv.com/resources/media2/16x9/587/1320/0x33/90/0adeb09f-9628-4b22-8ccb-5433c6237981-Screenshot20261209183024.png",
-    "thumbW": 1320,
-    "thumbH": 743,
-    "topic": "엔스케일, 앤트로픽용 웨스트버지니아 모나크 데이터센터 공사 중단",
-    "indices": "S&P 500 -2.91% · 나스닥 -3.03%",
-    "opening": "다우가 1,586포인트 빠지며 11월 5일 이후 가장 나쁜 하루를 보냈습니다."
+    "id": "2026-12-28_monday",
+    "date": "2026-12-28",
+    "mode": "monday",
+    "title": "서명 없이 법이 되는 칩 규제, 이번 주 봐야 할 것들 | 12-28 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-28_monday",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-28_monday/",
+    "thumbUrl": "https://dims.apnews.com/dims4/default/6684572/2147483647/strip/true/crop/4896x3264+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F36%2Fe9%2F46d459c2fd703df6597497ac9d91%2Fc656923d39024368b85d28e71a811bc7",
+    "thumbW": 1200,
+    "thumbH": 800,
+    "topic": "트럼프, 칩 수출통제법 서명 거부하되 1월 1일 발효 허용",
+    "indices": "S&P 500 +0.71% · 나스닥 +0.63%",
+    "opening": "안녕하세요, 좋은 주말 보내셨는지요?"
   },
-  "posts": 3
+  "posts": 4
 }
