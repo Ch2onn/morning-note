@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-27T22:13:42.171Z",
-  "builtAt": "2026-12-27T22:13:40.007Z",
+  "publishedAt": "2026-12-28T22:06:23.718Z",
+  "builtAt": "2026-12-28T22:06:23.638Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-28_monday",
-    "date": "2026-12-28",
-    "mode": "monday",
-    "title": "서명 없이 법이 되는 칩 규제, 이번 주 봐야 할 것들 | 12-28 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-28_monday",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-28_monday/",
-    "thumbUrl": "https://dims.apnews.com/dims4/default/6684572/2147483647/strip/true/crop/4896x3264+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F36%2Fe9%2F46d459c2fd703df6597497ac9d91%2Fc656923d39024368b85d28e71a811bc7",
-    "thumbW": 1200,
-    "thumbH": 800,
-    "topic": "트럼프, 칩 수출통제법 서명 거부하되 1월 1일 발효 허용",
-    "indices": "S&P 500 +0.71% · 나스닥 +0.63%",
-    "opening": "안녕하세요, 좋은 주말 보내셨는지요?"
+    "id": "2026-12-29_daily",
+    "date": "2026-12-29",
+    "mode": "daily",
+    "title": "쿠바 공습에도 -0.16%, 진짜 숙제는 2년물 4.86% | 12-29 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-29_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-29_daily/",
+    "thumbUrl": "https://image.cnbcfm.com/api/v1/image/108577680-1798463677027-gettyimages-2310992035-AFP_E3HX4WE.jpeg?v=1798463700&w=1920&h=1080",
+    "thumbW": 1920,
+    "thumbH": 1080,
+    "topic": "미국의 쿠바 아바나 항구 공습 (12월 28일)",
+    "indices": "S&P 500 -0.16% · 나스닥 -0.38%",
+    "opening": "현지 월요일 새벽 미국이 쿠바를 공습했는데, S&P 500은 0.16% 내리는 데 그쳤습니다."
   },
-  "posts": 4
+  "posts": 5
 }
