@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-28T22:07:43.049Z",
-  "builtAt": "2026-12-28T22:07:42.996Z",
+  "publishedAt": "2026-12-29T22:05:01.825Z",
+  "builtAt": "2026-12-29T22:05:01.739Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-29_daily",
-    "date": "2026-12-29",
+    "id": "2026-12-30_daily",
+    "date": "2026-12-30",
     "mode": "daily",
-    "title": "쿠바 공습에도 -0.16%, 진짜 숙제는 2년물 4.86% | 12-29 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-29_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-29_daily/",
-    "thumbUrl": "https://image.cnbcfm.com/api/v1/image/108577680-1798463677027-gettyimages-2310992035-AFP_E3HX4WE.jpeg?v=1798463700&w=1920&h=1080",
+    "title": "크리스마스에 털린 제미나이, 의회에 서는 AI CEO 5명 | 12-30 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-30_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-30_daily/",
+    "thumbUrl": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
     "thumbW": 1920,
     "thumbH": 1080,
-    "topic": "미국의 쿠바 아바나 항구 공습 (12월 28일)",
-    "indices": "S&P 500 -0.16% · 나스닥 -0.38%",
-    "opening": "현지 월요일 새벽 미국이 쿠바를 공습했는데, S&P 500은 0.16% 내리는 데 그쳤습니다."
+    "topic": "구글 제미나이 4 모델 코드 유출 (12월 24~25일 침입, 29일 공시)",
+    "indices": "S&P 500 -0.34% · 나스닥 -0.61%",
+    "opening": "지수는 이틀째 조금씩 밀렸는데요, 속을 들여다보면 조용한 날은 아니었습니다."
   },
-  "posts": 5
+  "posts": 6
 }
