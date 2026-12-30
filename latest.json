@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-29T22:05:01.825Z",
-  "builtAt": "2026-12-29T22:05:01.739Z",
+  "publishedAt": "2026-12-30T22:06:15.027Z",
+  "builtAt": "2026-12-30T22:06:14.942Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-30_daily",
-    "date": "2026-12-30",
+    "id": "2026-12-31_daily",
+    "date": "2026-12-31",
     "mode": "daily",
-    "title": "크리스마스에 털린 제미나이, 의회에 서는 AI CEO 5명 | 12-30 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-30_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-30_daily/",
-    "thumbUrl": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
-    "thumbW": 1920,
-    "thumbH": 1080,
-    "topic": "구글 제미나이 4 모델 코드 유출 (12월 24~25일 침입, 29일 공시)",
-    "indices": "S&P 500 -0.34% · 나스닥 -0.61%",
-    "opening": "지수는 이틀째 조금씩 밀렸는데요, 속을 들여다보면 조용한 날은 아니었습니다."
+    "title": "\"그들이 아니라 내가 끊었다\" 머스크의 반박, 의사록엔 빅스텝까지 | 12-31 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-31_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-31_daily/",
+    "thumbUrl": "https://www.theglobeandmail.com/resizer/v2/MG7PSX2BVNAPLCM2BZIJA57N4M.jpg?auth=9edcb771ca2fb67830b6f4d54e740477e319ed7742ff981bda5f1c85b0762dfd&width=1200&height=800&quality=80&smart=true",
+    "thumbW": 1200,
+    "thumbH": 800,
+    "topic": "스페이스X, 앤트로픽 클로드로 그록을 학습시켰다는 보도 (12월 30일)",
+    "indices": "S&P 500 -0.84% · 나스닥 -0.83%",
+    "opening": "사흘 연속 하락이고, 이번엔 폭이 좀 컸습니다."
   },
-  "posts": 6
+  "posts": 7
 }
