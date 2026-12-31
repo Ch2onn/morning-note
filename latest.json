@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-30T22:07:38.697Z",
-  "builtAt": "2026-12-30T22:07:38.596Z",
+  "publishedAt": "2026-12-31T22:05:18.588Z",
+  "builtAt": "2026-12-31T22:05:16.101Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2026-12-31_daily",
-    "date": "2026-12-31",
+    "id": "2027-01-01_daily",
+    "date": "2027-01-01",
     "mode": "daily",
-    "title": "\"그들이 아니라 내가 끊었다\" 머스크의 반박, 의사록엔 빅스텝까지 | 12-31 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2026-12-31_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2026-12-31_daily/",
-    "thumbUrl": "https://www.theglobeandmail.com/resizer/v2/MG7PSX2BVNAPLCM2BZIJA57N4M.jpg?auth=9edcb771ca2fb67830b6f4d54e740477e319ed7742ff981bda5f1c85b0762dfd&width=1200&height=800&quality=80&smart=true",
-    "thumbW": 1200,
-    "thumbH": 800,
-    "topic": "스페이스X, 앤트로픽 클로드로 그록을 학습시켰다는 보도 (12월 30일)",
-    "indices": "S&P 500 -0.84% · 나스닥 -0.83%",
-    "opening": "사흘 연속 하락이고, 이번엔 폭이 좀 컸습니다."
+    "title": "이란이 다시 흔든 마지막 장, 10년물 5.2%로 끝난 2026년 | 01-01 미국 시황 정리",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2027-01-01_daily",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2027-01-01_daily/",
+    "thumbUrl": "https://images.axios.com/a5fSzKpNUad7mD4CCqtmt5y9RE0=/0x0:6000x3375/1366x768/2026/12/31/1798735904898.jpeg",
+    "thumbW": 1366,
+    "thumbH": 768,
+    "topic": "트럼프 대통령, 이란 재공습 검토 (12월 31일 \"아직 결정 안 했다\")",
+    "indices": "S&P 500 -0.90% · 나스닥 -0.96%",
+    "opening": "새해 첫날 아침인데, 마지막 장은 개운하지 않았습니다."
   },
-  "posts": 7
+  "posts": 8
 }
