@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-31T22:05:18.588Z",
-  "builtAt": "2026-12-31T22:05:16.101Z",
+  "publishedAt": "2027-01-01T22:07:32.083Z",
+  "builtAt": "2027-01-01T22:07:29.396Z",
   "site": "https://ch2onn.github.io/morning-note/",
   "latest": {
-    "id": "2027-01-01_daily",
-    "date": "2027-01-01",
-    "mode": "daily",
-    "title": "이란이 다시 흔든 마지막 장, 10년물 5.2%로 끝난 2026년 | 01-01 미국 시황 정리",
-    "url": "https://ch2onn.github.io/morning-note/#/p/2027-01-01_daily",
-    "stubUrl": "https://ch2onn.github.io/morning-note/p/2027-01-01_daily/",
-    "thumbUrl": "https://images.axios.com/a5fSzKpNUad7mD4CCqtmt5y9RE0=/0x0:6000x3375/1366x768/2026/12/31/1798735904898.jpeg",
-    "thumbW": 1366,
-    "thumbH": 768,
-    "topic": "트럼프 대통령, 이란 재공습 검토 (12월 31일 \"아직 결정 안 했다\")",
-    "indices": "S&P 500 -0.90% · 나스닥 -0.96%",
-    "opening": "새해 첫날 아침인데, 마지막 장은 개운하지 않았습니다."
+    "id": "2027-01-02_weekly",
+    "date": "2027-01-02",
+    "mode": "weekly",
+    "title": "인사이더 테크리포트 스타일 주간 정리 | 1월 1주차",
+    "url": "https://ch2onn.github.io/morning-note/#/p/2027-01-02_weekly",
+    "stubUrl": "https://ch2onn.github.io/morning-note/p/2027-01-02_weekly/",
+    "thumbUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2311808998.jpg?c=16x9&q=w_1600,c_fill",
+    "thumbW": 1600,
+    "thumbH": 900,
+    "topic": "트럼프 대통령 \"이란 공습, 임박하지 않았다\" (12월 31일 마러라고)",
+    "indices": "",
+    "opening": "신정 휴장으로 나흘만 열린 한 주였는데요, 나흘 모두 내렸습니다."
   },
-  "posts": 8
+  "posts": 9
 }
